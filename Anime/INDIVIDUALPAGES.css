@@ -1,0 +1,450 @@
+:root {
+  --primaryDay-color: darkred;
+  --textDay-color: white;
+  --innerDay-color:#242424;
+  --innerSecondaryDay-color:#333333;
+  --button-color: lightgray;
+  --buttonBorder-color:black;
+  --tabsButton-hoverColor:rgb(82, 2, 2);
+  --inputHover-color: white;
+  --mainBody-font: Arial, Helvetica, sans-serif;
+}
+
+.nightMode {
+    --primaryDay-color: #121212;
+    --textDay-color: white;
+    --innerDay-color: #1e1e1e;
+    --innerSecondaryDay-color: #292929;
+    --button-color: #444444;
+    --buttonBorder-color: white;
+    --tabsButton-hoverColor: #555555;
+    --inputHover-color: #666666;
+}
+
+.hidden {
+    display: none;
+}
+
+body {
+    background: var(--primaryDay-color);
+    font-family: var(--mainBody-font);
+}
+
+
+#container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+#inner {
+    width: min(95%, 1600px);
+    margin: 0 auto;
+}
+
+
+
+.banner {
+    width: 100%;
+    background-color: var(--innerDay-color);
+    color: var(--textDay-color);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+
+.bannerLEVEL1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    background-color: var(--innerSecondaryDay-color);
+}
+
+.bannerLEVEL1 form {
+    display: flex;
+    gap: 5px;
+}
+
+
+.bannerLEVEL1 input {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+.bannerLEVEL1 button {
+    padding: 10px 15px;
+    cursor: pointer;
+}
+/* Bottom row */
+.bannerLEVEL2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 25px;
+    background-color: #454545;
+}
+
+
+.bannerLEVEL2 p {
+    margin: 0;
+}
+
+
+.bannerLEVEL2 button {
+    padding: 10px 15px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
+.bannerLEVEL2 button:hover {
+    background-color: darkred;
+}
+.bannerLEVEL2 li {
+    display: inline;
+    padding: 20px;
+}
+
+/* Main content */
+#mainContent {
+    display: grid;
+    grid-template-columns: minmax(240px, 0.8fr) minmax(0, 2fr);
+    gap: 2rem;
+    align-items: stretch;
+}
+
+/* Left Side Content */
+
+.leftSideContent {
+    background-color: var(--innerDay-color);
+    display: flex;
+    flex-direction: column;
+    border-radius: 1rem;
+    width: 100%;
+    align-items: center;
+    margin-top: 1rem;
+    min-height: 100%;
+    color: var(--textDay-color);
+    box-sizing: border-box;
+    padding: 1rem;
+}
+
+.leftSideContent img{
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    border-radius: 1rem;
+    margin: 1rem;
+}
+
+#addToWatching {
+    width: 90%;
+    max-width: 205px;
+    font-size: 1rem;
+    border-style: solid;
+    border-radius: 3rem;
+    border-color: var(--buttonBorder-color);
+    background: var(--button-color);
+    margin-bottom: 2rem;
+    padding: 0.7rem;
+    
+}
+
+#addToWatching:hover {
+    background: var(--inputHover-color);
+}
+
+.submitFormContainer {
+    background: var(--innerSecondaryDay-color);
+    display: flex;
+    border-radius: 0.5vh;
+    width: 20vh;
+    align-self: center;
+    margin-left: 2vh;
+    padding: 2vh;
+}
+
+.submitFormContainer form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 1vh;
+}
+
+.submitFormContainer select {
+    flex: 1;
+    min-width: 0;
+    box-sizing: border-box;
+    border-radius: 2vh;
+    background: var(--button-color);
+}
+
+.submitFormContainer label {
+    color: var(--textDay-color);
+}
+
+.submitFormContainer button {
+    background: var(--button-color);
+    border-radius: 2vh;
+}
+
+.submitFormContainer p {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1vh;
+    width: 100%;
+}
+
+.removeFormContainer {
+    background: var(--innerSecondaryDay-color);
+    display: flex;
+    border-radius: 0.5vh;
+    width: 20vh;
+    align-self: center;
+    margin-left: 2vh;
+    padding: 2vh;
+    margin-top: 3vh;
+}
+
+.removeFormContainer form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 1vh;
+}
+
+.removeFormContainer button {
+    background: var(--button-color);
+    border-radius: 2vh;
+}
+
+/* Right side css begins here */
+
+.rightSideContent {
+    background-color: var(--innerDay-color);
+    color: var(--textDay-color);
+    display: flex;
+    flex-direction: column;
+    border-radius: 1rem;
+    min-width: 0;
+    margin-top: 1rem;
+    grid-template-columns: minmax(240px, 0.8fr) minmax(0, 2fr);
+    min-height: 100%;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+.rightSideContent h2 {
+    margin-top: 1rem;
+}
+
+.rightSideContent button {
+    min-width: 100px;
+    min-height: 40px;
+    cursor: pointer;
+    padding: 0.6rem 1rem;
+    background-color: var(--primaryDay-color);
+    border-radius: 0.5rem;
+    border: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: white;
+    margin: 0.3rem;
+}
+
+.rightSideContainer {
+    margin: 1rem;
+    min-width: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.rightSideContent button:hover {
+    background-color: var(--tabsButton-hoverColor);
+}
+
+#mainDescription {
+    align-content:flex-start;
+    margin: 2vh;
+}
+
+.tabButtons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.tabButtons button {
+    flex: 1 1 auto;
+}
+
+.rightSideContent .tablinks.active {
+    background-color: var(--tabsButton-hoverColor);
+    border: 2px solid white;
+}
+
+#detailsContainer, #charactersContainer, #statsContainer, #recommendationsContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+    margin: 1rem;
+    min-width: 0;
+}
+/*Details Container CSS*/
+.animeTitle, .animeVideo{
+    flex: 1;
+    min-width: 0;
+}
+
+.animeTitle h2 {
+    margin-top: 0;
+}
+
+.animeTitle span {
+    font-size: 0.8em;
+    font-weight: normal;
+    margin-left: 0.5rem;
+}
+
+.animeVideo {
+    flex: 1;
+}
+
+.animeVideo iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 0.5rem;
+}
+/*Details Container CSS Ends*/
+
+
+@media screen and (max-width: 1024px) {
+    #inner {
+        width: 96%;
+    }
+
+    #mainContent {
+        grid-template-columns: 220px minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .rightSideContent {
+        padding: 0.5rem;
+    }
+
+    .rightSideContent button {
+        font-size: 0.8rem;
+        min-width: 85px;
+    }
+
+    #detailsContainer, #charactersContainer, #statsContainer, #recommendationsContainer {
+        gap: 1rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #inner {
+        width: 95%;
+    }
+
+    #mainContent {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .leftSideContent {
+        min-height: auto;
+        width: 100%;
+    }
+
+    .leftSideContent img {
+        max-width: 200px;
+    }
+
+    .rightSideContent {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .rightSideContainer {
+        margin: 0.5rem;
+    }
+
+    #detailsContainer, #charactersContainer, #statsContainer, #recommendationsContainer {
+        gap: 1rem;
+        flex-direction: column;
+    }
+
+    .animeTitle, .animeVideo {
+        width: 100%;
+    }
+
+    .tabButtons button {
+        flex: 1 1 40%;
+    }
+
+    .submitFormContainer, .removeFormContainer {
+        width: 90%;
+        max-width: 300px;
+        margin: 1rem auto;
+        box-sizing: border-box;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .bannerLEVEL1 {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .bannerLEVEL1 form {
+        width: 100%;
+    }
+
+    .bannerLEVEL1 input {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .bannerLEVEL2 {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .bannerLEVEL2 ul {
+        padding: 0;
+        text-align: center;
+    }
+
+    .bannerLEVEL2 ul {
+        padding: 0;
+        text-align: center;
+    }
+
+    .bannerLEVEL2 li {
+        display: inline-block;
+        padding: 0.5rem;
+    }
+
+    .rightSideContent button {
+        font-size: 0.75rem;
+        padding: 0.5rem;
+    }
+
+    #mainDescription {
+        margin: 0.5rem;
+    }
+
+    .animeTitle h2 {
+        font-size: 1.3rem;
+    }
+}
