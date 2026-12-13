@@ -23,7 +23,7 @@
 export const anime = [
    {
       id: 1,
-      link:"../Anime/VINLANDSAGA.html",
+      link:"./Anime/VINLANDSAGA.html",
       name:"Vinland Saga",
       japaneseName: "ヴィンランド・サガ",
       type: "TV",
@@ -39,7 +39,7 @@ export const anime = [
    },
    {
       id: 2,
-      link:"../Anime/VINLANDSAGAS2.html",
+      link:"./Anime/VINLANDSAGAS2.html",
       name:"Vinland Saga Season 2",
       japaneseName: "ヴィンランド・サガ Season 2",
       type: "TV",
@@ -55,7 +55,7 @@ export const anime = [
    },
    {
       id: 3,
-      link:"../Anime/CHAINSAWMAN.html",
+      link:"./Anime/CHAINSAWMAN.html",
       name:"Chainsaw Man",
       japaneseName: "チェンソーマン",
       type: "TV",
@@ -71,7 +71,7 @@ export const anime = [
    },
    {
       id: 4,
-      link:"../Anime/MYHEROACADEMIA.html",
+      link:"./Anime/MYHEROACADEMIA.html",
       name:"Boku no Hero Academia",
       japaneseName: "僕のヒーローアカデミア",
       type: "TV",
@@ -87,7 +87,7 @@ export const anime = [
    },
    {
       id: 5,
-      link:"../Anime/MYHEROACADEMIAS2.html",
+      link:"./Anime/MYHEROACADEMIAS2.html",
       name:"Boku no Hero Academia 2nd Season",
       japaneseName: "僕のヒーローアカデミア",
       type: "TV",
@@ -103,7 +103,7 @@ export const anime = [
    },
    {
       id: 6,
-      link:"../Anime/MYHEROACADEMIAS3.html",
+      link:"./Anime/MYHEROACADEMIAS3.html",
       name:"Boku no Hero Academia 3rd Season",
       japaneseName: "僕のヒーローアカデミア",
       type: "TV",
@@ -119,7 +119,7 @@ export const anime = [
    },
    {
       id: 7,
-      link:"../Anime/MYHEROACADEMIAS4.html",
+      link:"./Anime/MYHEROACADEMIAS4.html",
       name:"Boku no Hero Academia 4th Season",
       japaneseName: "僕のヒーローアカデミア",
       type: "TV",
@@ -135,7 +135,7 @@ export const anime = [
    },
    {
       id: 8,
-      link:"../Anime/MYHEROACADEMIAS5.html",
+      link:"./Anime/MYHEROACADEMIAS5.html",
       name:"Boku no Hero Academia 5th Season",
       japaneseName: "僕のヒーローアカデミア",
       type: "TV",
@@ -151,7 +151,7 @@ export const anime = [
    },
    {
       id: 9,
-      link:"../Anime/MYHEROACADEMIAS6.html",
+      link:"./Anime/MYHEROACADEMIAS6.html",
       name:"Boku no Hero Academia 6th Season",
       japaneseName: "僕のヒーローアカデミア",
       type: "TV",
@@ -167,7 +167,7 @@ export const anime = [
    },
    {
       id: 10,
-      link:"../Anime/MYHEROACADEMIAS7.html",
+      link:"./Anime/MYHEROACADEMIAS7.html",
       name:"Boku no Hero Academia 7th Season",
       japaneseName: "僕のヒーローアカデミア 第7期",
       type: "TV",
@@ -183,7 +183,7 @@ export const anime = [
    },
    {
       id: 11,
-      link:"../Anime/MYHEROACADEMIAS8.html",
+      link:"./Anime/MYHEROACADEMIAS8.html",
       name:"Boku no Hero Academia Final Season",
       japaneseName: "僕のヒーローアカデミア FINAL SEASON",
       type: "TV",
